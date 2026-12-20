@@ -1,9 +1,9 @@
 app-id: rest.insomnia.Insomnia
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 base: org.electronjs.Electron2.BaseApp
-base-version: '25.08'
+base-version: '26.08'
 separate-locales: false
 command: insomnia
 rename-icon: insomnia
@@ -59,8 +59,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/Kong/insomnia/releases/download/core@13.4.0/Insomnia.Core-13.4.0.AppImage
-        sha256: aa28f6916b3b65828cb7b27a86652fda6090a98fc46ec947d90f90ef18d6497c
+          https://github.com/Kong/insomnia/releases/download/core@13.5.0/Insomnia.Core-13.5.0.AppImage
+        sha256: c9360782ffdd0a9129ab67a1636189db5d21409c7dcc2410ec33fc9d866137c5
         x-checker-data:
           type: anitya
           project-id: 372839
