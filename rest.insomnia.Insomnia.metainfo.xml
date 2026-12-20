@@ -50,8 +50,6 @@
     </screenshot>
   </screenshots>
 
-  <launchable type="desktop-id">rest.insomnia.Insomnia.desktop</launchable>
-
   <releases>
     <release version="13.4.0" date="2026-10-29">
       <description></description>
